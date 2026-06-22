@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support — Yolo</title>
+<style>
+  :root{--bg:#0B1411;--surf:#11201A;--line:#1E3329;--ink:#EAF3EE;--mut:#8AA396;--lime:#C6F541;--lime2:#A9E024}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{-webkit-text-size-adjust:100%}
+  body{background:var(--bg);color:var(--ink);font:16px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,sans-serif;
+    background-image:radial-gradient(120% 70% at 50% -10%,rgba(198,245,65,.06),transparent 60%);min-height:100vh}
+  .wrap{max-width:720px;margin:0 auto;padding:48px 24px 96px}
+  a.back{display:inline-flex;align-items:center;gap:8px;color:var(--lime);text-decoration:none;font-weight:600;font-size:14px;margin-bottom:32px}
+  a.back:hover{opacity:.8}
+  .tag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--lime);
+    background:rgba(198,245,65,.1);border:1px solid rgba(198,245,65,.25);padding:5px 12px;border-radius:999px;margin-bottom:18px}
+  h1{font-size:clamp(30px,6vw,44px);line-height:1.08;letter-spacing:-.03em;font-weight:800;margin-bottom:14px}
+  .lead{color:var(--mut);font-size:18px;margin-bottom:36px;max-width:54ch}
+  .contact{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:44px}
+  a.btn{display:inline-flex;align-items:center;gap:9px;padding:13px 20px;border-radius:13px;text-decoration:none;font-weight:600;font-size:15px}
+  a.btn.pri{background:linear-gradient(150deg,var(--lime),var(--lime2));color:#0B1411;box-shadow:0 12px 28px -14px rgba(198,245,65,.7)}
+  a.btn.pri:hover{filter:brightness(1.05)}
+  h2{font-size:16px;font-weight:700;letter-spacing:.01em;color:var(--mut);text-transform:uppercase;letter-spacing:.1em;font-size:13px;margin:0 0 14px}
+  .faq{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--surf)}
+  details{border-bottom:1px solid var(--line)}
+  details:last-child{border-bottom:0}
+  summary{padding:18px 22px;cursor:pointer;font-weight:600;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px;transition:color .15s}
+  summary::-webkit-details-marker{display:none}
+  summary:hover{color:var(--lime)}
+  summary .chev{color:var(--lime);transition:transform .25s;flex:none}
+  details[open] summary .chev{transform:rotate(90deg)}
+  .ans{padding:0 22px 20px;color:var(--mut)}
+  footer{margin-top:48px;padding-top:24px;border-top:1px solid var(--line);font-size:13px;color:var(--mut)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="index.html">← Yolo</a>
+  <span class="tag">Support</span>
+  <h1>How can we help?</h1>
+  <p class="lead">Yolo is a one-person project built with care. Email gets a real, prompt reply — usually within a day.</p>
+
+  <div class="contact">
+    <a class="btn pri" href="mailto:ruzibekov44@gmail.com?subject=Yolo%20support">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none"><path d="M3 6.5 12 13l9-6.5M4 5h16a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Z" stroke="#0B1411" stroke-width="1.8" stroke-linejoin="round"/></svg>
+      ruzibekov44@gmail.com
+    </a>
+  </div>
+
+  <h2>Frequently asked</h2>
+  <div class="faq">
+    <details open>
+      <summary>Do I need an account or internet? <span class="chev">›</span></summary>
+      <div class="ans">No. Yolo works fully offline. There is no sign-up, no login and no data leaves your device.</div>
+    </details>
+    <details>
+      <summary>How is my training plan built? <span class="chev">›</span></summary>
+      <div class="ans">Your run/walk ratio is calculated from a short self-assessment (age, weight, height and how long you can run today), not a fixed template. It grows about 10% per week and eases off for older or heavier runners.</div>
+    </details>
+    <details>
+      <summary>The audio cadence coach isn't playing. <span class="chev">›</span></summary>
+      <div class="ans">Make sure your phone isn't on silent and the in-run sound toggle (top right of the run screen) is on. The metronome mixes with your music rather than stopping it.</div>
+    </details>
+    <details>
+      <summary>Why does Yolo ask for location? <span class="chev">›</span></summary>
+      <div class="ans">Only to measure distance and pace during an active run. Coordinates are processed on your device and never uploaded. You can run without granting it — you'll just lose live distance.</div>
+    </details>
+    <details>
+      <summary>Will I lose my stats if I reset my plan? <span class="chev">›</span></summary>
+      <div class="ans">No. Your run history and personal records are kept separately and survive a plan reset.</div>
+    </details>
+    <details>
+      <summary>How do I change the app language? <span class="chev">›</span></summary>
+      <div class="ans">Open Settings inside the app and pick English, Russian or Uzbek. The whole interface updates instantly.</div>
+    </details>
+  </div>
+
+  <footer>© 2026 Shavkatbek Ruzibekov · Yolo · <a href="privacy.html" style="color:var(--mut)">Privacy Policy</a></footer>
+</div>
+</body>
+</html>
